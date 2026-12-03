@@ -386,7 +386,11 @@ have a manufacturerIdentifierType (occ.\ 1).
            \end{minipage} \\
   \hline
   11     & Date                                 & 0--n
-         & Dates relevant to the instrument instance & ISO 8601 \\
+         & Dates relevant to the instrument instance
+         & ISO 8601: either a single date or a date interval expressed
+           as start and end date separated by a solidus (`/'). For
+           open ended intervals, either start or end date (but not
+           both) may be empty. \\
   \hline
   11.1   & dateType                             & 1
          & The type of the date
@@ -395,6 +399,9 @@ have a manufacturerIdentifierType (occ.\ 1).
              \begin{itemize}[nosep,leftmargin=3.5ex]
              \item Commissioned
              \item DeCommissioned
+             \item Maintenance
+             \item Upgraded
+             \item Damaged
              \end{itemize}
              \vspace{1ex}
            \end{minipage} \\
