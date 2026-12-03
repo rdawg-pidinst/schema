@@ -607,14 +607,30 @@ of the instrument.  The dateType sub-property indicates the nature of
 that event.  Table \ref{tab:schema:values:dateType} lists the allowed
 values for dateType.
 
-\begin{longtable}{|l|l|}
+\begin{longtable}{|l|p{\valdefcolw}|}
   \hline
-  \emph{Value} & \emph{Definition} \\
+  \emph{Value}   & \emph{Definition} \\
   \hline \endhead
   \hline \endfoot\endlastfoot
-  Commissioned   & The date when the instrument started to be in operation \\
-  DeCommissioned & The date when the instrument ceased to be in operation \\
-  \hline
+  Commissioned   &
+  The date when the instrument started to be in operation
+  \\ \hline
+  DeCommissioned &
+  The date when the instrument ceased to be in operation
+  \\ \hline
+  Maintenance    &
+  An intervention to keep up the function of the instrument happened
+  at this date. This may include repairing the instrument after a
+  damage.
+  \\ \hline
+  Upgraded       &
+  An intervention aiming at improving the performance or capabilities
+  of the instrument happened at this date.
+  \\ \hline
+  Damaged        &
+  The instrument has been damaged or a damage has been noted at this
+  date.
+  \\ \hline
   \caption{Values for dateType}
   \label{tab:schema:values:dateType}
 \end{longtable}
