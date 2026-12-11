@@ -279,14 +279,9 @@ classes:
     mixins:
       - PIDInstObjectMixin
     attributes:
-      value:
+      date:
         description: The date itself.
-        notes:
-          - The slot is named `value` rather than `date` because of a bug in
-            LinkML-Py’s Pydantic code generator.
-        see_also:
-          - https://github.com/linkml/linkml/issues/3376
-        range: date
+        range: PIDInstDateOrDateRange
         required: true
       type:
         description:
@@ -415,6 +410,20 @@ classes:
           version 1.0.
         range: PIDInstVersion
 
+types:
+  PIDInstDateOrDateRange:
+    typeof: string
+    description:
+      Either a single date in the ISO-8601 format, or a date interval expressed
+      as start and end date separated by a solidus (`/`). For open ended
+      intervals, either start or end date (but not both) may be empty.
+    notes:
+      - There is no type in LinkML (nor in most programming languages for that
+        matter) that can store indifferently a date or a date range. Rather than
+        representing a date-or-date-range value as a plain string, we represent
+        it as a _type_ of string, which will allow implementations to create
+        their own type of object to represent such a value.
+
 enums:
   PIDInstVersion:
     description: Available versions of the PIDInst model.
@@ -431,6 +440,30 @@ enums:
         description: The date when the instrument started to be in operation.
       DeComissioned:
         description: The date when the instrument ceased to be in operation.
+      Maintenance:
+        description:
+          An intervention to keep up the function of the instrument happened at
+          this date. This may include repairing the instrument after a damage.
+        instantiates:
+          - pidinst:PIDInstVersionable
+        annotations:
+          added_in: "1.1"
+      Upgraded:
+        description:
+          An intervention aiming at improving the performance or capabilities of
+          the instrument happened at this date.
+        instantiates:
+          - pidinst:PIDInstVersionable
+        annotations:
+          added_in: "1.1"
+      Damaged:
+        description:
+          The instrument has been damaged or a damage has been noted at this
+          date.
+        instantiates:
+          - pidinst:PIDInstVersionable
+        annotations:
+          added_in: "1.1"
 
   PIDInstRelatedIdentifierType:
     description: Possible types of related identifiers for an instrument.
