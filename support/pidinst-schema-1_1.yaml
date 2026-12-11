@@ -438,7 +438,7 @@ enums:
     permissible_values:
       Commissioned:
         description: The date when the instrument started to be in operation.
-      DeComissioned:
+      DeCommissioned:
         description: The date when the instrument ceased to be in operation.
       Maintenance:
         description:
