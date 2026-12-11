@@ -560,8 +560,10 @@ enums:
       identifiers.
     permissible_values:
       IsDescribedBy:
+        title: Is Described By
         description: The lined resource is a document describing the instrument.
       IsNewVersionOf:
+        title: Is New Version Of
         description:
           If an instrument is substantially modified, a new PID may be
           attributed to the new version. In that case the old and the new PID
@@ -569,6 +571,7 @@ enums:
           new PID record to link the old instrument before the modification.
         meaning: dcterms:replaces
       IsPreviousVersionOf:
+        title: Is Previous Version Of
         description:
           If an instrument is substantially modified, a new PID may be
           attributed to the new version. In that case the old and the new PID
@@ -577,6 +580,7 @@ enums:
           modification.
         meaning: dcterms:isReplacedBy
       HasComponent:
+        title: Has Component
         description:
           In the case of a complex instrument, having multiple components that
           may be considered as instruments in their own right, with their own
@@ -584,6 +588,7 @@ enums:
           the PID record of the compound instrument to link the components.
         meaning: dcterms:hasPart
       IsComponentOf:
+        title: Is Component Of
         description:
           In the case of a complex instrument, having multiple components that
           may be considered as instruments in their own right, with their own
@@ -596,22 +601,26 @@ enums:
           relation type applies.
         meaning: dcterms:references
       HasMetadata:
+        title: Has Metadata
         description:
           If there is additional metadata describing the instrument, possibly
           using a community specific metadata standard, that metadata record may
           be linked using `HasMetadata`.
       WasUsedIn:
+        title: Was Used In
         description:
           If the instrument has been deployed in some research activity, such as
           a cruise of a research vessel, `WasUsedIn` may be used to link that
           activity.
       IsIdenticalTo:
+        title: Is Identical To
         description:
           If multiple PIDs have been attributed to a single instrument (which
           should preferably be avoided in the first place), these PID records
           should be linked to each other using `IsIdenticalTo`.
         meaning: skos:exactMatch
       IsAttachedTo:
+        title: Is Attached To
         description:
           If the instrument is permanently attached to another instrument, the
           PID record for both instruments should link to each other using
@@ -621,8 +630,10 @@ enums:
     description: Possible types of alternate identifiers for a PIDINST instance.
     permissible_values:
       SerialNumber:
+        title: Serial Number
         description: A serial number attributed by the manufacturer.
       InventoryNumber:
+        title: Inventory Number
         description: An inventory number used by the owner.
       Other:
         description: Any other kind of identifier.
