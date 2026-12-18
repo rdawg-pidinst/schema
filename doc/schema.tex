@@ -164,12 +164,15 @@ versions.
 
 Version 1.1 of the PIDINST schema includes these changes:
 \begin{itemize}
+\item Fix unclear specification of the allowed values for Date.
+\item Add Maintenance, Upgraded, and Damaged to the controlled list of
+  values for dateType.
 \item Add new property MeasurementTechnique with sub-properties.
 \item Add new property MeasuredQuantity with sub-properties.
+\item Deprecate MeasuredVariable in favor of MeasuredQuantity.
 \item Add new property Subject with sub-properties.
 \item Add SWHID (software hash identifier) to the controlled list of
   values for relatedIdentifierType.
-\item Deprecate MeasuredVariable in favor of MeasuredQuantity.
 \end{itemize}
 
 In addition to these schema changes, starting with version 1.1, we now
