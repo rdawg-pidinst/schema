@@ -199,6 +199,7 @@ using the properties RelatedIdentifier with relationType IsDescribedBy
 or HasMetadata provided in the schema.
 
 \subsection{Overview}
+\label{schema:overview}
 
 Table \ref{tab:schema:propoverview} provides an overview of the
 properties in the PIDINST schema.  The last column indicates whether
@@ -246,6 +247,7 @@ of the standard values for unknown information may be used instead,
 see Appendix \ref{appendix:unknown}.
 
 \subsection{Definition of the PIDINST properties}
+\label{schema:properties}
 
 Table \ref{tab:schema:expandprops} provides a detailed description for
 the properties in the PIDINST metadata schema.  Simple properties,
@@ -597,6 +599,7 @@ first and only consider MeasuredVariable as a fallback when the former
 is not provided.
 
 \subsection{Definition of terms in controlled lists of values}
+\label{schema:controlledvalues}
 
 For some properties, the allowed values are constrained to a
 controlled list.  In the following, we define the semantics of the
@@ -609,6 +612,7 @@ terms and provide guidance on when to use them.
 \addtolength{\valdefcolw}{-4\tabcolsep}
 
 \subsubsection{dateType}
+\label{schema:controlledvalues:datetype}
 
 The Date property allows references to relevant events in the lifetime
 of the instrument.  The dateType sub-property indicates the nature of
@@ -648,6 +652,7 @@ the semantic of corresponding Date values and what a date interval is
 supposed to mean.
 
 \subsubsection{relatedIdentifierType}
+\label{schema:controlledvalues:relatedidentifiertype}
 
 The RelatedIdentifier property should be used to link other resources
 of any kind related to the instrument, referring to a persistent
@@ -753,6 +758,7 @@ have been adopted from the DataCite Metadata Schema
 \end{longtable}
 
 \subsubsection{relationType}
+\label{schema:controlledvalues:relationtype}
 
 The RelatedIdentifier property should be used to link other resources
 of any kind related to the instrument, referring to a persistent
@@ -825,6 +831,7 @@ relationType.
 \end{longtable}
 
 \subsubsection{alternateIdentifierType}
+\label{schema:controlledvalues:alternateidentifiertype}
 
 If the instrument is also registered elsewhere using any other kind of
 identifier, these identifiers may be stored in the AlternateIdentifier
