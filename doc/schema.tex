@@ -598,6 +598,17 @@ Consumers of a PIDINST record should always check MeasuredQuantity
 first and only consider MeasuredVariable as a fallback when the former
 is not provided.
 
+For the Date property, the maintainer needs to use common sense to
+decide which events to report in the PID record: there is a need to
+balance the completeness of information against the effort of
+maintenance.  A complete event log might be better placed in an
+in-house instrument database or on the instrument landing page.  So it
+is a legitimate choice to only report the most important events in the
+PID record that have a significant impact on the operation of the
+instrument or the collected data.  The semantics of a Date value
+depends on its dateType sub-property, as described in the Section
+\ref{schema:controlledvalues:datetype}.
+
 \subsection{Definition of terms in controlled lists of values}
 \label{schema:controlledvalues}
 
@@ -647,9 +658,30 @@ values for dateType.
   \label{tab:schema:values:dateType}
 \end{longtable}
 
-FIXME: add documentation on the usage of the dateType values and on
-the semantic of corresponding Date values and what a date interval is
-supposed to mean.
+The Date property itself may either be a single point in time or a
+date interval.  The semantic depends on the dateType.  For
+interventions having a well defined start and end, including
+Commissioned, DeCommissioned, Maintenance, and Upgraded, a date
+interval would indicate this start and end date of the intervention.
+In the case of Damaged, there are two different possible cases: either
+the damage is a continuous degradation that happened over this date
+interval, or the interval might express an uncertainty: the exact
+point in time is not known, it is only known that the damage happened
+within this period of time.  In the case of Commissioned and
+DeCommissioned it may make sense not to report the full date interval,
+but only the relevant single date: for Commissioned this should be the
+end date of the of the commissioning, e.g.\ when the instrument
+started regular operation, for DeCommissioned this should be the start
+date, e.g.\ when regular operation stopped for the decommissioning.
+
+For Upgraded, a decision need to be taken: if the modification of the
+instrument is substantial, it might be the most appropriate option to
+issue a new PID for the modified instrument and to link the old and
+the new PID with RelatedIdentifier having relationType
+IsPreviousVersionOf and IsNewVersionOf respectively, see Section
+\ref{schema:controlledvalues:relationtype}.  For less significant
+changes, a Date entry with dateType Upgraded may be added to the PID
+record.
 
 \subsubsection{relatedIdentifierType}
 \label{schema:controlledvalues:relatedidentifiertype}
