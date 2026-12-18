@@ -242,9 +242,10 @@ the property is:
   \label{tab:schema:propoverview}
 \end{longtable}
 
-If a value for any of the mandatory properties is not available, one
-of the standard values for unknown information may be used instead,
-see Appendix \ref{appendix:unknown}.
+If the value for any of the mandatory properties is not available, one
+of the standard values for unknown information from the DataCite
+Metadata Schema \cite{datacite:schema} may be used instead, see
+Appendix~\ref{appendix:unknown}.
 
 \subsection{Definition of the PIDINST properties}
 \label{schema:properties}
@@ -499,8 +500,9 @@ have a manufacturerIdentifierType (occ.\ 1).
          & Free text \\
   \hline
   14     & MeasurementTechnique                 & 0--n
-         & The protocol that the instrument follows or the physical
-           phenomenon it makes use of in order to make its observation
+         & The protocol that the instrument follows, or the physical
+           phenomenon it makes use of, in order to make its measurements
+           or observations
          & \\
   \hline
   14.1   & measurementTechniqueName             & 1
@@ -589,7 +591,7 @@ observation is done.
 
 The MeasuredVariable property from PIDINST version 1.0 has been
 deprecated in favour of MeasuredQuantity, because MeasuredVariable is
-a simple property that does include an identifier sub-property and
+a simple property that does not include an identifier sub-property and
 thus does not allow linking terms from external vocabularies.  Please
 use MeasuredQuantity when creating a PIDINST record.  If you are
 concerned about compatibility with older consumers of the record, you
@@ -614,7 +616,7 @@ depends on its dateType sub-property, as described in the Section
 
 For some properties, the allowed values are constrained to a
 controlled list.  In the following, we define the semantics of the
-terms and provide guidance on when to use them.
+terms in each of those lists and provide guidance on when to use them.
 
 \newlength{\valnamecolw}\settowidth{\valnamecolw}{IsPreviousVersionOf}
 \newlength{\valdefcolw}
@@ -642,17 +644,17 @@ values for dateType.
   The date when the instrument ceased to be in operation
   \\ \hline
   Maintenance    &
-  An intervention to keep up the function of the instrument happened
-  at this date. This may include repairing the instrument after a
-  damage.
+  The date on which an intervention was performed to preserve the
+  functioning of the instrument.  This may include repairing the
+  instrument after a damage.
   \\ \hline
   Upgraded       &
-  An intervention aiming at improving the performance or capabilities
-  of the instrument happened at this date.
+  The date on which work was carried out to improve the performance or
+  capabilities of the instrument
   \\ \hline
   Damaged        &
-  The instrument has been damaged or a damage has been noted at this
-  date.
+  The date on which the instrument was damaged or damage to it was
+  noted
   \\ \hline
   \caption{Values for dateType}
   \label{tab:schema:values:dateType}
