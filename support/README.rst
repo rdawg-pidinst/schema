@@ -9,17 +9,14 @@ This includes:
 + examples: examples of serializations of instrument metedata using
   the PIDINST schema.  Examples collected so far:
 
-  - hzb-nanocluster.xml: NanoclusterTrap, an experimental station at
-    HZB's electron storage ring BESSY II.
+  - hzb-e2.xml: the neutron diffraction beamline E2 at HZB's neutron
+    source BER II (decommissioned in 2019).
 
-  - hzb-mx-14-1.xml, hzb-mx-14-1-pilatus.xml: Macromolecular
-    Crystallography experimental station 14.1 at HZB's electron
-    storage ring BESSY II.  This example describes the experimental
-    station (hzb-mx-14-1.xml) itself and a separate record for one of
-    it's major components, the Pilatus 6M detector
-    (hzb-mx-14-1-pilatus.xml).  Both records are linked using the
-    related identifier property with related identifier type
-    `HasComponent` / `IsComponentOf`.
+  - hzb-ue52_pgm.xml, hzb-ion-trap.xml: Ion Trap, a beamline and
+    corresponding experimental station at HZB's synchrotron radiation
+    source BESSY II.  This example shows two separate instrument
+    records that are related to each other with related identifier
+    type `IsAttachedTo`.
 
 Note that the PIDINST schema by itself only defines the properties to
 represent instrument descriptions and the semantics of these
