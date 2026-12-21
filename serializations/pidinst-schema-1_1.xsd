@@ -156,6 +156,9 @@
                 <xs:restriction base="xs:string">
                   <xs:enumeration value="Commissioned"/>
                   <xs:enumeration value="DeCommissioned"/>
+                  <xs:enumeration value="Maintenance"/>
+                  <xs:enumeration value="Upgraded"/>
+                  <xs:enumeration value="Damaged"/>
                 </xs:restriction>
               </xs:simpleType>
             </xs:attribute>
