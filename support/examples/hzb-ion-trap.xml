@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns="https://schema.pidinst.org/v1/xsd"
+            xsi:schemaLocation="https://schema.pidinst.org/v1/xsd https://schema.pidinst.org/1.1/xsd/pidinst-schema.xsd">
+    <identifier identifierType="DOI">10.5442/NI000004</identifier>
+    <schemaVersion>1.1</schemaVersion>
+    <landingPage>https://www.helmholtz-berlin.de/pubbin/igama_output?modus=einzel&amp;sprache=en&amp;gid=2516&amp;typoid=79864</landingPage>
+    <name>Ion Trap</name>
+    <owners>
+        <owner>
+            <ownerName>Helmholtz-Zentrum Berlin für Materialien und Energie</ownerName>
+            <ownerIdentifier ownerIdentifierType="ROR">02aj13c28</ownerIdentifier>
+        </owner>
+    </owners>
+    <manufacturers>
+        <manufacturer>
+            <manufacturerName>Helmholtz-Zentrum Berlin für Materialien und Energie</manufacturerName>
+            <manufacturerIdentifier manufacturerIdentifierType="ROR">02aj13c28</manufacturerIdentifier>
+        </manufacturer>
+    </manufacturers>
+    <description>The Ion trap instrument is located downstream from the focus of the UE52_PGM beamline and due to the low divergence of the x-ray beam, ideal conditions for the effective irradiation of the ion cloud in the Ion trap station are achieved. The UE52_PGM is an undulator beamline with a plane-grating monochromator delivering soft X-ray radiation with variable polarization.
+The Ion Trap instrument is designed for x-ray magnetic circular dichroism (XMCD) spectroscopy of cold gaseous ions in a magnetic field of up to 5 T. Size-selected cluster ions, molecular ions, and ionic complexes can be studied using a unique cryogenic linear quadrupole ion trap with 5 T superconducting solenoid. The radio-frequency ion trap is operated at the space-charge limit for high signal-to-noise ratio. Magnetron sputtering and gas aggregation is the standard ion source, but other ion sources can be added as well.</description>
+    <instrumentTypes>
+        <instrumentType>
+            <instrumentTypeName>Synchrotron experimental station</instrumentTypeName>
+        </instrumentType>
+    </instrumentTypes>
+    <relatedIdentifiers>
+        <relatedIdentifier relatedIdentifierType="DOI" relationType="IsAttachedTo">10.5442/NI000003</relatedIdentifier>
+        <relatedIdentifier relatedIdentifierType="DOI" relationType="IsDescribedBy">10.17815/jlsrf-3-143</relatedIdentifier>
+    </relatedIdentifiers>
+    <measurementTechniques>
+         <measurementTechnique>
+	     <measurementTechniqueName>x-ray magnetic circular dichroism</measurementTechniqueName>
+	     <measurementTechniqueIdentifier measurementTechniqueIdentifierType="PURL">http://purl.org/pan-science/PaNET/PaNET01137</measurementTechniqueIdentifier>
+	 </measurementTechnique>
+    </measurementTechniques>
+    <subjects>
+        <subject>
+	    <subjectName>BESSY II</subjectName>
+	</subject>
+    </subjects>
+</instrument>

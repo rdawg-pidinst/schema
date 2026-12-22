@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns="https://schema.pidinst.org/v1/xsd"
+            xsi:schemaLocation="https://schema.pidinst.org/v1/xsd https://schema.pidinst.org/1.1/xsd/pidinst-schema.xsd">
+    <identifier identifierType="DOI">10.5442/NI000001</identifier>
+    <schemaVersion>1.1</schemaVersion>
+    <landingPage>https://www.helmholtz-berlin.de/pubbin/igama_output?modus=einzel&amp;sprache=en&amp;gid=1698</landingPage>
+    <name>E2 - Flat-Cone Diffractometer</name>
+    <owners>
+        <owner>
+            <ownerName>Helmholtz-Zentrum Berlin für Materialien und Energie</ownerName>
+            <ownerIdentifier ownerIdentifierType="ROR">02aj13c28</ownerIdentifier>
+        </owner>
+    </owners>
+    <manufacturers>
+        <manufacturer>
+            <manufacturerName>Helmholtz-Zentrum Berlin für Materialien und Energie</manufacturerName>
+            <manufacturerIdentifier manufacturerIdentifierType="ROR">02aj13c28</manufacturerIdentifier>
+        </manufacturer>
+    </manufacturers>
+    <description>A 3-dimensional part of the reciprocal space can be scanned in less then five steps by combining the “off-plane Bragg-scattering” and the flat-cone layer concept while using a new computer-controlled tilting axis of the detector bank. Parasitic scattering from cryostat or furnace walls is reduced by an oscillating "radial" collimator. The datasets and all connected information is stored in one independent NeXus file format for each measurement and can be easily archived. The software package TVneXus deals with the raw data sets, the transformed physical spaces and the usual data analysis tools (e.g. MatLab). TVneXus can convert to various data sets e.g. into powder diffractograms, linear detector projections, rotation crystal pictures or the 2D/3D reciprocal space.</description>
+    <instrumentTypes>
+        <instrumentType>
+            <instrumentTypeName>Neutron source beamline</instrumentTypeName>
+        </instrumentType>
+    </instrumentTypes>
+    <dates>
+        <date dateType="Commissioned">2007-01-01</date>
+        <date dateType="DeCommissioned">2019-12-31</date>
+    </dates>
+    <relatedIdentifiers>
+        <relatedIdentifier relatedIdentifierType="DOI" relationType="IsDescribedBy">10.17815/jlsrf-4-110</relatedIdentifier>
+    </relatedIdentifiers>
+    <measurementTechniques>
+         <measurementTechnique>
+	     <measurementTechniqueName>neutron diffraction</measurementTechniqueName>
+	     <measurementTechniqueIdentifier measurementTechniqueIdentifierType="PURL">http://purl.org/pan-science/PaNET/PaNET01217</measurementTechniqueIdentifier>
+	 </measurementTechnique>
+    </measurementTechniques>
+    <subjects>
+        <subject>
+	    <subjectName>BER II</subjectName>
+	</subject>
+    </subjects>
+</instrument>
