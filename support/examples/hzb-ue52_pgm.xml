@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns="https://schema.pidinst.org/v1/xsd"
+            xsi:schemaLocation="https://schema.pidinst.org/v1/xsd https://schema.pidinst.org/1.1/xsd/pidinst-schema.xsd">
+    <identifier identifierType="DOI">10.5442/NI000003</identifier>
+    <schemaVersion>1.1</schemaVersion>
+    <landingPage>https://www.helmholtz-berlin.de/pubbin/igama_output?modus=einzel&amp;sprache=en&amp;gid=1927&amp;typoid=79865</landingPage>
+    <name>UE52_PGM Ion trap</name>
+    <owners>
+        <owner>
+            <ownerName>Helmholtz-Zentrum Berlin für Materialien und Energie</ownerName>
+            <ownerIdentifier ownerIdentifierType="ROR">02aj13c28</ownerIdentifier>
+        </owner>
+    </owners>
+    <manufacturers>
+        <manufacturer>
+            <manufacturerName>Helmholtz-Zentrum Berlin für Materialien und Energie</manufacturerName>
+            <manufacturerIdentifier manufacturerIdentifierType="ROR">02aj13c28</manufacturerIdentifier>
+        </manufacturer>
+    </manufacturers>
+    <description>The UE52_PGM Ion trap is an undulator beamline with a plane-grating monochromator delivering soft X-ray radiation with variable polarization for the Ion Trap station.</description>
+    <instrumentTypes>
+        <instrumentType>
+            <instrumentTypeName>Synchrotron beamline</instrumentTypeName>
+        </instrumentType>
+    </instrumentTypes>
+    <relatedIdentifiers>
+        <relatedIdentifier relatedIdentifierType="DOI" relationType="IsAttachedTo">10.5442/NI000004</relatedIdentifier>
+        <relatedIdentifier relatedIdentifierType="DOI" relationType="IsDescribedBy">10.17815/jlsrf-3-142</relatedIdentifier>
+    </relatedIdentifiers>
+    <subjects>
+        <subject>
+	    <subjectName>BESSY II</subjectName>
+	</subject>
+        <subject>
+	    <subjectName>X-ray radiation</subjectName>
+	</subject>
+        <subject>
+	    <subjectName>polarization</subjectName>
+	</subject>
+    </subjects>
+</instrument>
