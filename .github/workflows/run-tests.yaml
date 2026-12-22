@@ -1,0 +1,32 @@
+name: Run Test
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+jobs:
+  Test_XSD:
+    runs-on: ubuntu-latest
+    env:
+      XML_CATALOG_FILES: /tmp/xsd/catalog.xml
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v6
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install curl libxml2-utils
+      - name: Download common XSD files and setup a catalog
+        run: |
+          mkdir /tmp/xsd
+          curl --no-progress-meter --output /tmp/xsd/XMLSchema.xsd http://www.w3.org/2009/XMLSchema/XMLSchema.xsd
+          curl --no-progress-meter --output /tmp/xsd/xml-2001.xsd http://www.w3.org/2001/xml.xsd
+          curl --no-progress-meter --output /tmp/xsd/xml-2009.xsd http://www.w3.org/2009/01/xml.xsd
+          xmlcatalog --noout --create $XML_CATALOG_FILES
+          xmlcatalog --noout --add uri http://www.w3.org/2001/xml.xsd /tmp/xsd/xml-2001.xsd $XML_CATALOG_FILES
+          xmlcatalog --noout --add uri http://www.w3.org/2009/01/xml.xsd /tmp/xsd/xml-2009.xsd $XML_CATALOG_FILES
+      - name: Test with xmllint
+        run: |
+          xmllint --schema /tmp/xsd/XMLSchema.xsd --noout serializations/pidinst-schema-1_0.xsd
+          xmllint --schema /tmp/xsd/XMLSchema.xsd --noout serializations/pidinst-schema-1_1.xsd
+          for f in support/examples/*.xml; do xmllint --schema serializations/pidinst-schema-1_1.xsd --noout $f; done
