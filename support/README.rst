@@ -6,8 +6,6 @@ This includes:
 
 + pidinst-schema-1_0.schema.json: a JSON Schema representation.
 
-+ pidinst-schema-1_1.yaml: a LinkML representation.
-
 + examples: examples of serializations of instrument metedata using
   the PIDINST schema.  Examples collected so far:
 
