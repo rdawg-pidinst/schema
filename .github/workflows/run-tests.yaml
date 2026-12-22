@@ -30,3 +30,19 @@ jobs:
           xmllint --schema /tmp/xsd/XMLSchema.xsd --noout serializations/pidinst-schema-1_0.xsd
           xmllint --schema /tmp/xsd/XMLSchema.xsd --noout serializations/pidinst-schema-1_1.xsd
           for f in support/examples/*.xml; do xmllint --schema serializations/pidinst-schema-1_1.xsd --noout $f; done
+
+  Test_LinkML:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v6
+      - name: Install Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install LinkML
+        run: pip install linkml
+      - name: Validate the LinkML schema itself
+        run: linkml validate serializations/pidinst-schema-1_1.yaml
+      - name: Validate JSON example against LinkML schema
+        run: linkml validate -s serializations/pidinst-schema-1_1.yaml support/examples/hzb-ion-trap.json
