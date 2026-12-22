@@ -16,3 +16,7 @@ The list of supported serialization formats includes:
 - XML: XML Schema Definition files are provided in
   `pidinst-schema-<v>.xsd`, where the `<v>` stands for the PIDINST
   schema version.
+
+- LinkML: LinkML schema files are provided in
+  `pidinst-schema-<x>.yaml`, where the `<v>` stands for the PIDINST
+  schema version.
